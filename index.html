@@ -1,0 +1,869 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>从一根竹到一张纸 —— 富阳竹纸</title>
+<meta name="description" content="从一根竹到一张纸——走进浙江富阳竹纸：认识嫩竹与纤维、理清制浆脉络、亲见一帘抄纸、细观湿纸与成纸。">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body id="top">
+
+<!-- 顶部极简导航（下滚隐去，上滚重现） -->
+<nav class="nav" id="nav" aria-label="主导航">
+  <div class="nav-in">
+    <a class="brand" href="#top">
+      <span class="brand-mark" aria-hidden="true">纸</span>
+      <span class="brand-text">富阳竹纸<small>从一根竹到一张纸</small></span>
+    </a>
+    <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="navLinks" aria-label="打开菜单">
+      <span></span>
+    </button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#origin" data-sec="origin"><span class="nav-no">01</span>竹从哪里来</a></li>
+      <li><a href="#pulp" data-sec="pulp"><span class="nav-no">02</span>竹怎样成为浆</a></li>
+      <li><a href="#sheet" data-sec="sheet"><span class="nav-no">03</span>亲手看懂抄纸</a></li>
+      <li><a href="#finish" data-sec="finish"><span class="nav-no">04</span>从湿纸到成纸</a></li>
+      <li><a href="#about" data-sec="about"><span class="nav-no">05</span>资料与说明</a></li>
+    </ul>
+  </div>
+  <div class="read-progress" id="readProgress" aria-hidden="true"></div>
+</nav>
+
+<!-- 宽屏右侧静音章节刻度 -->
+<aside class="chapter-rail" id="chapterRail" aria-label="章节索引">
+  <a href="#hero" class="rail-dot active" data-sec="hero" aria-label="开场"><span>序</span></a>
+  <a href="#origin" class="rail-dot" data-sec="origin" aria-label="01 竹从哪里来"><span>01</span></a>
+  <a href="#pulp" class="rail-dot" data-sec="pulp" aria-label="02 竹怎样成为浆"><span>02</span></a>
+  <a href="#sheet" class="rail-dot" data-sec="sheet" aria-label="03 亲手看懂抄纸"><span>03</span></a>
+  <a href="#finish" class="rail-dot" data-sec="finish" aria-label="04 从湿纸到成纸"><span>04</span></a>
+  <a href="#about" class="rail-dot" data-sec="about" aria-label="05 资料与说明"><span>05</span></a>
+</aside>
+
+<!-- 首屏：纸张近景 + 竖排轴 + 居中大标题 -->
+<header class="hero" id="hero">
+  <div class="hero-paper" aria-hidden="true">
+    <img class="hero-img" id="heroImg" src="assets/img/hero-paper.jpg" alt="" decoding="async">
+    <div class="hero-veil"></div>
+    <svg class="hero-laid" viewBox="0 0 1440 900" preserveAspectRatio="none">
+      <g stroke="#8e7f63" stroke-width="0.6" opacity="0.16" fill="none">
+        <line x1="0" y1="90" x2="1440" y2="90"/>
+        <line x1="0" y1="180" x2="1440" y2="180"/>
+        <line x1="0" y1="270" x2="1440" y2="270"/>
+        <line x1="0" y1="360" x2="1440" y2="360"/>
+        <line x1="0" y1="450" x2="1440" y2="450"/>
+        <line x1="0" y1="540" x2="1440" y2="540"/>
+        <line x1="0" y1="630" x2="1440" y2="630"/>
+        <line x1="0" y1="720" x2="1440" y2="720"/>
+        <line x1="0" y1="810" x2="1440" y2="810"/>
+      </g>
+      <g stroke="#8e7f63" stroke-width="0.5" stroke-dasharray="2 8" opacity="0.18" fill="none">
+        <line x1="240" y1="0" x2="240" y2="900"/>
+        <line x1="720" y1="0" x2="720" y2="900"/>
+        <line x1="1200" y1="0" x2="1200" y2="900"/>
+      </g>
+    </svg>
+  </div>
+
+  <div class="hero-in">
+    <div class="hero-axis reveal-1">
+      <p class="hero-vertical">浙江富阳 · 竹纸</p>
+      <span class="hero-seal" aria-hidden="true">竹<br>纸</span>
+    </div>
+    <h1 class="reveal-2">从一根竹<br>到一张纸</h1>
+    <p class="hero-sub reveal-3">一帘清浆里的竹脉与时光</p>
+    <div class="hero-cta-wrap reveal-4">
+      <a class="hero-cta" href="#origin">
+        <span>开始探索</span>
+        <svg class="cta-ico" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true">
+          <path d="M9 3v12M4.5 10.5L9 15l4.5-4.5"/>
+        </svg>
+      </a>
+    </div>
+  </div>
+
+  <div class="scroll-hint" aria-hidden="true">
+    <span>向下滚动</span>
+    <i></i>
+  </div>
+</header>
+
+<!-- 宽屏两侧极淡竹影与纸页边饰（纯装饰，≥1320px 显示） -->
+<div class="side-deco" aria-hidden="true">
+  <div class="deco-left"></div>
+  <div class="deco-right"></div>
+</div>
+
+<main id="main">
+
+<!-- ==================== 01 竹从哪里来 ==================== -->
+<section class="sec sec-origin" id="origin">
+  <div class="wrap">
+    <div class="origin-spread">
+      <figure class="editorial-plate fade">
+        <div class="plate-frame">
+          <img src="assets/img/origin-bamboo.jpg" alt="浙江富阳山间晨雾中的嫩毛竹林" loading="eager">
+        </div>
+        <figcaption class="plate-cap">
+          <span class="cap-tag">山林 · 取材</span>
+          <span>杭州西南富阳，湖源、大源一带竹林连绵</span>
+        </figcaption>
+      </figure>
+
+      <div class="origin-copy">
+        <p class="kicker fade"><span class="no">01</span>竹从哪里来</p>
+        <h2 class="sec-title fade">纸，从一片竹林开始</h2>
+        <p class="lead fade">富阳地处杭州西南，境内湖源、大源一带竹林连绵，山泉清冽，造纸传统绵延数百年。当地北宋泗洲造纸遗址，更留下了宋代造纸作坊的实物证据。2006年，“竹纸制作技艺”列入第一批国家级非物质文化遗产名录（编号 Ⅷ-71，由浙江富阳申报）。</p>
+        <p class="lead fade">造纸所用的竹子讲究“不老不嫩”——专取嫩竹（嫩毛竹）。太嫩则纤维偏软、成纸乏力；太老则木质化加重、难于分散。长而柔软的竹纤维，正是富阳竹纸强韧又细腻的根基。</p>
+
+        <dl class="fact-strip fade">
+          <div class="fact-item">
+            <dt>重要产地</dt>
+            <dd>浙江杭州 · 富阳</dd>
+          </div>
+          <div class="fact-item">
+            <dt>非遗名录</dt>
+            <dd>国家级 · Ⅷ-71</dd>
+          </div>
+          <div class="fact-item">
+            <dt>核心原料</dt>
+            <dd>嫩毛竹 · 不老不嫩</dd>
+          </div>
+        </dl>
+      </div>
+    </div>
+
+    <!-- 材料切面图谱：从竹秆到纤维 -->
+    <div class="specimen-strip fade">
+      <figure class="specimen-photo">
+        <img src="assets/img/origin-fiber.jpg" alt="剖开的嫩毛竹段、竹丝与柔软竹纤维标本" loading="eager">
+      </figure>
+      <div class="specimen-meta">
+        <p class="specimen-kicker">材料标本 · 由竹至纤</p>
+        <h3>一根嫩竹里，真正成为纸的是哪一层？</h3>
+        <p class="specimen-text">破开竹秆，最外侧青绿坚硬的<strong>竹青</strong>与最内侧薄脆的<strong>竹黄</strong>都在预处理中去除；真正留下来制成纸浆的，是中间洁净、富有韧性的竹肉纤维层。</p>
+        <div class="layer-tabs" role="tablist" aria-label="竹材层次观察">
+          <button class="layer-btn active" type="button" role="tab" aria-selected="true" data-layer="meat">竹肉中层 · 留用</button>
+          <button class="layer-btn" type="button" role="tab" aria-selected="false" data-layer="skin">竹青竹黄 · 去除</button>
+          <button class="layer-btn" type="button" role="tab" aria-selected="false" data-layer="fiber">柔韧长纤 · 成纸</button>
+        </div>
+        <p class="layer-detail" id="layerDetail" aria-live="polite">竹肉位于竹壁中层，细胞壁柔韧且杂质少，经腌渍蒸煮后易分离出长而柔韧的纤维束，是手工竹纸的骨架所在。</p>
+      </div>
+    </div>
+
+    <!-- 三张材料展开卡（整卡可点 + 键盘可达） -->
+    <div class="cards" id="originCards">
+      <article class="card fade" tabindex="0" role="button" aria-expanded="false">
+        <div class="card-top">
+          <span class="card-idx">Ⅰ</span>
+          <span class="card-plus" aria-hidden="true"></span>
+        </div>
+        <h3>
+          <svg viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M14 25V4"/>
+            <path d="M10.5 11.5h7M10.5 18.5h7"/>
+            <path d="M14 9c-2-3.2-5.2-4.6-8.5-4.4.4 3.4 2.2 6.2 6.2 7"/>
+            <path d="M14 14.5c2.2-2.6 5.4-3.8 8.5-3.4-.6 3.2-2.6 5.4-6.4 6"/>
+          </svg>
+          <span>嫩毛竹 · 纸的骨架</span>
+        </h3>
+        <div class="more">
+          <p>竹纸以嫩竹为原料，砍伐讲究“不老不嫩”：太嫩纤维太软，成纸易松散；太老则木质素重、不易软化分解。骨架选得妥当，后续每一道工序才有着落。</p>
+        </div>
+        <p class="tip">展开细读</p>
+      </article>
+
+      <article class="card fade" tabindex="0" role="button" aria-expanded="false">
+        <div class="card-top">
+          <span class="card-idx">Ⅱ</span>
+          <span class="card-plus" aria-hidden="true"></span>
+        </div>
+        <h3>
+          <svg viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M9 4v20M19 4v20"/>
+            <path d="M9 9.5h10M9 14h10M9 18.5h10" opacity=".6"/>
+            <path d="M5.5 6.5c1.2 4.5 1.2 10.5 0 15" stroke-dasharray="2 2.5"/>
+            <path d="M22.5 6.5c-1.2 4.5-1.2 10.5 0 15" stroke-dasharray="2 2.5"/>
+          </svg>
+          <span>竹青与竹黄 · 去掉的部分</span>
+        </h3>
+        <div class="more">
+          <p>竹材的外皮（竹青）与内壁膜层（竹黄）在预处理中会被削去或经浸泡脱除，只取纯净的中间层制浆。杂质越少，纤维越纯，成纸才越洁净匀称。</p>
+        </div>
+        <p class="tip">展开细读</p>
+      </article>
+
+      <article class="card fade" tabindex="0" role="button" aria-expanded="false">
+        <div class="card-top">
+          <span class="card-idx">Ⅲ</span>
+          <span class="card-plus" aria-hidden="true"></span>
+        </div>
+        <h3>
+          <svg viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M3.5 9.5c3.5-3 7-3 10.5 0s7 3 10.5 0"/>
+            <path d="M3.5 14.5c3.5-3 7-3 10.5 0s7 3 10.5 0"/>
+            <path d="M3.5 19.5c3.5-3 7-3 10.5 0s7 3 10.5 0"/>
+          </svg>
+          <span>纤维 · 纸的本质</span>
+        </h3>
+        <div class="more">
+          <p>嫩竹纤维细长而柔软，在水中舒展后彼此纵横交织。所谓制浆与抄纸，本质就是把坚韧的竹秆分解成根根独立纤维，再重新编织成一片轻薄的平面。</p>
+        </div>
+        <p class="tip">展开细读</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== 02 竹怎样成为浆 ==================== -->
+<section class="sec sec-pulp" id="pulp">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="kicker fade"><span class="no">02</span>竹怎样成为浆</p>
+      <h2 class="sec-title fade">一根竹，怎样变成一槽浆？</h2>
+      <p class="lead fade">制浆的本质是改变材料的形态：把整根嫩竹截断、浸泡、以石灰腌料软化、蒸煮、捶打、漂洗，直至竹材彻底分解为一槽悬浮于水中的细腻纤维。传统技艺细目繁复、各地分合不一，这里沿着《天工开物》所载竹纸脉络，呈现从竹化浆的主干次序。</p>
+    </div>
+
+    <!-- 材料状态带：四重形态转变（可点看形态特征） -->
+    <div class="state-showcase fade">
+      <div class="state-band" role="tablist" aria-label="竹材四重形态转变">
+        <button class="state active" type="button" role="tab" aria-selected="true" data-state="0">
+          <span class="state-num">一</span>
+          <svg class="pic" viewBox="0 0 110 86" fill="none" aria-hidden="true">
+            <g stroke="#485838" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M44 76V14"/>
+              <path d="M62 76V18"/>
+              <path d="M40 30h26M40 52h26M41 72h24"/>
+              <path d="M62 24c8-6 17-8 25-6-5 6-13 9-25 8" fill="#6b7d57" fill-opacity=".16"/>
+              <path d="M44 38c-8-5-16-6-23-4 4 5 11 8 23 7" fill="#6b7d57" fill-opacity=".12"/>
+            </g>
+          </svg>
+          <b>竹料</b>
+          <small>整竿嫩竹</small>
+        </button>
+
+        <div class="state-arrow" aria-hidden="true">
+          <svg viewBox="0 0 36 16" fill="none" stroke="currentColor" stroke-width="1.2">
+            <path d="M2 8h28M24 3l6 5-6 5"/>
+          </svg>
+        </div>
+
+        <button class="state" type="button" role="tab" aria-selected="false" data-state="1">
+          <span class="state-num">二</span>
+          <svg class="pic" viewBox="0 0 110 86" fill="none" aria-hidden="true">
+            <g stroke="#856b48" stroke-width="1.5" stroke-linecap="round">
+              <path d="M18 28c14-7 28 7 42 0s20-5 32 1"/>
+              <path d="M14 42c16-6 28 8 44 1s22-6 36 0"/>
+              <path d="M20 56c14-7 26 7 40 0s20-4 30 2"/>
+              <path d="M28 66c12-4 24 4 38-1s16-3 22 0" opacity=".55"/>
+            </g>
+          </svg>
+          <b>料丝</b>
+          <small>腌煮捶散</small>
+        </button>
+
+        <div class="state-arrow" aria-hidden="true">
+          <svg viewBox="0 0 36 16" fill="none" stroke="currentColor" stroke-width="1.2">
+            <path d="M2 8h28M24 3l6 5-6 5"/>
+          </svg>
+        </div>
+
+        <button class="state" type="button" role="tab" aria-selected="false" data-state="2">
+          <span class="state-num">三</span>
+          <svg class="pic" viewBox="0 0 110 86" fill="none" aria-hidden="true">
+            <rect x="16" y="24" width="78" height="44" rx="4" fill="#a98f6a" fill-opacity=".12" stroke="#6f6759" stroke-width="1.5"/>
+            <path d="M16 36c13 4 26-4 39 0s26 4 39 0" stroke="#856b48" stroke-width="1.4" fill="none"/>
+            <g stroke="#6f6759" stroke-width="1.2" stroke-linecap="round" opacity=".75">
+              <path d="M28 48q7-3 14 0"/>
+              <path d="M52 54q8 3 16-1"/>
+              <path d="M70 46q6-2 12 1"/>
+              <path d="M36 59q7 2 13-1"/>
+            </g>
+          </svg>
+          <b>纸浆</b>
+          <small>纤维悬浮</small>
+        </button>
+
+        <div class="state-arrow" aria-hidden="true">
+          <svg viewBox="0 0 36 16" fill="none" stroke="currentColor" stroke-width="1.2">
+            <path d="M2 8h28M24 3l6 5-6 5"/>
+          </svg>
+        </div>
+
+        <button class="state" type="button" role="tab" aria-selected="false" data-state="3">
+          <span class="state-num">四</span>
+          <svg class="pic" viewBox="0 0 110 86" fill="none" aria-hidden="true">
+            <g transform="rotate(-4 55 46)">
+              <rect x="20" y="26" width="70" height="40" rx="2" fill="#fcfaf5" stroke="#544f46" stroke-width="1.5"/>
+              <path d="M28 36h54M28 46h54M28 56h54" stroke="#a98f6a" stroke-width=".9" opacity=".65"/>
+              <path d="M32 42q14-4 28 1t18-2" stroke="#6b7d57" stroke-width="1" opacity=".55"/>
+            </g>
+          </svg>
+          <b>湿纸</b>
+          <small>帘上成形</small>
+        </button>
+      </div>
+      <div class="state-readout" id="stateReadout" aria-live="polite">
+        <span class="state-badge">形态一 · 竹料</span>
+        <p>当年生嫩毛竹砍伐截段，纤维尚紧密包裹在竹壁胶质与木质素之中，呈坚挺固态。</p>
+      </div>
+    </div>
+
+    <!-- 六环节排序互动 -->
+    <div class="sort-game fade" id="sortGame">
+      <div class="sort-head">
+        <div>
+          <p class="sort-eyebrow">工序推演</p>
+          <h3>试一试：把制浆六道主干排成一条线</h3>
+        </div>
+        <div class="sort-meter" id="sortMeter" aria-live="polite">已排入 <b>0</b> / 6</div>
+      </div>
+      <p class="sort-desc">下方六个环节已打乱顺序。单击卡片选中后再点空槽放入，也可双击卡片直落下一空位或直接拖放；若需调整，轻点已排好的槽位即可取回重排。</p>
+
+      <div class="sort-layout">
+        <div class="slots" id="slots" aria-label="排序目标槽位">
+          <div class="slot" data-index="0" tabindex="0" role="button" aria-label="第 1 步槽位">
+            <span class="order">01</span>
+            <div class="slot-body">
+              <div class="slot-main">
+                <span class="name placeholder">点击或拖入第 1 步</span>
+                <span class="slot-undo" aria-hidden="true">点击取回</span>
+              </div>
+              <span class="why" hidden></span>
+            </div>
+          </div>
+          <div class="slot" data-index="1" tabindex="0" role="button" aria-label="第 2 步槽位">
+            <span class="order">02</span>
+            <div class="slot-body">
+              <div class="slot-main">
+                <span class="name placeholder">点击或拖入第 2 步</span>
+                <span class="slot-undo" aria-hidden="true">点击取回</span>
+              </div>
+              <span class="why" hidden></span>
+            </div>
+          </div>
+          <div class="slot" data-index="2" tabindex="0" role="button" aria-label="第 3 步槽位">
+            <span class="order">03</span>
+            <div class="slot-body">
+              <div class="slot-main">
+                <span class="name placeholder">点击或拖入第 3 步</span>
+                <span class="slot-undo" aria-hidden="true">点击取回</span>
+              </div>
+              <span class="why" hidden></span>
+            </div>
+          </div>
+          <div class="slot" data-index="3" tabindex="0" role="button" aria-label="第 4 步槽位">
+            <span class="order">04</span>
+            <div class="slot-body">
+              <div class="slot-main">
+                <span class="name placeholder">点击或拖入第 4 步</span>
+                <span class="slot-undo" aria-hidden="true">点击取回</span>
+              </div>
+              <span class="why" hidden></span>
+            </div>
+          </div>
+          <div class="slot" data-index="4" tabindex="0" role="button" aria-label="第 5 步槽位">
+            <span class="order">05</span>
+            <div class="slot-body">
+              <div class="slot-main">
+                <span class="name placeholder">点击或拖入第 5 步</span>
+                <span class="slot-undo" aria-hidden="true">点击取回</span>
+              </div>
+              <span class="why" hidden></span>
+            </div>
+          </div>
+          <div class="slot" data-index="5" tabindex="0" role="button" aria-label="第 6 步槽位">
+            <span class="order">06</span>
+            <div class="slot-body">
+              <div class="slot-main">
+                <span class="name placeholder">点击或拖入第 6 步</span>
+                <span class="slot-undo" aria-hidden="true">点击取回</span>
+              </div>
+              <span class="why" hidden></span>
+            </div>
+          </div>
+        </div>
+
+        <div class="pool-panel">
+          <p class="pool-label">待排环节（打乱顺序）</p>
+          <div class="pool" id="pool" aria-label="待排序环节卡片">
+            <button class="chip" type="button" data-step="2">
+              <svg class="chip-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M4.5 18.5c1.5-5.5 13.5-5.5 15 0z"/>
+                <circle cx="9" cy="8.5" r=".95" fill="currentColor" stroke="none"/>
+                <circle cx="13" cy="6.2" r=".95" fill="currentColor" stroke="none"/>
+                <circle cx="15.8" cy="10.2" r=".95" fill="currentColor" stroke="none"/>
+              </svg>
+              <span>石灰腌料</span>
+            </button>
+
+            <button class="chip" type="button" data-step="5">
+              <svg class="chip-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M4.5 7.5h15l-2 7h-11z"/>
+                <path d="M9 10.5h6.5M8 12.5h8"/>
+                <path d="M3.5 19.8c2-2 4-2 6 0s4 2 6 0 4-2 6 0"/>
+              </svg>
+              <span>漂洗调浆</span>
+            </button>
+
+            <button class="chip" type="button" data-step="0">
+              <svg class="chip-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M6 20.5L13 13.5"/>
+                <path d="M12.5 9.5l3-3 4 4-3 3z"/>
+                <path d="M8.5 7.5l2.5-1"/>
+              </svg>
+              <span>砍竹取材</span>
+            </button>
+
+            <button class="chip" type="button" data-step="4">
+              <svg class="chip-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 13h14l-1.8 6.5H6.8z"/>
+                <path d="M13 13L18.5 4.5"/>
+                <path d="M17.5 3.5l3 2-1.8 2.8-3-2z"/>
+              </svg>
+              <span>舂料捣浆</span>
+            </button>
+
+            <button class="chip" type="button" data-step="1">
+              <svg class="chip-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M12 3.5v6.2"/>
+                <path d="M3 13.2c2-2 4-2 6 0s4 2 6 0 4-2 6 0"/>
+                <path d="M3 18.2c2-2 4-2 6 0s4 2 6 0 4-2 6 0"/>
+              </svg>
+              <span>反复淹浸</span>
+            </button>
+
+            <button class="chip" type="button" data-step="3">
+              <svg class="chip-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M3.5 12.5h17"/>
+                <path d="M4.5 12.5h15v3.5a5.5 5.5 0 0 1-5.5 5.5h-4a5.5 5.5 0 0 1-5.5-5.5z"/>
+                <path d="M9.5 9.3c-1.2-1.8 1.2-2.7 0-4.8"/>
+                <path d="M14.5 9.3c-1.2-1.8 1.2-2.7 0-4.8"/>
+              </svg>
+              <span>蒸煮竹料</span>
+            </button>
+          </div>
+
+          <div class="sort-clue-box" id="sortClueBox" hidden>
+            <p><strong>思路线索：</strong>先得嫩竹 → 浸泡吸胀 → 石灰分解胶质软化 → 蒸煮除杂 → 捶打散纤 → 清水漂洗调匀成浆。</p>
+          </div>
+
+          <div class="sort-actions">
+            <button class="btn" id="sortCheck" type="button" disabled>检查排序</button>
+            <button class="btn ghost" id="sortReset" type="button">清空重排</button>
+            <button class="btn text-btn" id="sortHintBtn" type="button" aria-expanded="false">需要一点线索？</button>
+          </div>
+          <p class="sort-feedback" id="sortFeedback" aria-live="polite"></p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== 03 亲手看懂抄纸 ==================== -->
+<section class="sec sec-sheet" id="sheet">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="kicker fade"><span class="no">03</span>亲手看懂抄纸</p>
+      <h2 class="sec-title fade">一帘入水，一张湿纸</h2>
+      <p class="lead fade">抄纸是把“一槽浆”化为“一张纸”的瞬间。竹帘入槽时浆水穿帘而过，摇荡使长纤维纵横交错，平稳提帘后水分沥尽、纤维留于帘面——厚薄与匀度全凭匠人腕间分寸，也是整套技艺里最依赖手作经验的一步。</p>
+    </div>
+
+    <div class="papermaking fade">
+      <div class="pm-stage">
+        <!-- 四步直达刻度 -->
+        <div class="pm-steps-bar" role="tablist" aria-label="抄纸四步动作">
+          <button class="pm-tab" type="button" role="tab" aria-selected="false" data-pm-step="0"><span>01</span>入水</button>
+          <button class="pm-tab" type="button" role="tab" aria-selected="false" data-pm-step="1"><span>02</span>摇荡</button>
+          <button class="pm-tab" type="button" role="tab" aria-selected="false" data-pm-step="2"><span>03</span>提帘</button>
+          <button class="pm-tab" type="button" role="tab" aria-selected="false" data-pm-step="3"><span>04</span>沥水成纸</button>
+        </div>
+
+        <div class="pm-canvas-wrap">
+          <svg id="pmSvg" viewBox="0 0 880 460" role="img" aria-label="竹帘入槽抄纸四步动作图示">
+            <defs>
+              <!-- 工坊温润漫射天光 -->
+              <linearGradient id="pmSkyG" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#fbf8f1"/>
+                <stop offset="68%" stop-color="#f5efe3"/>
+                <stop offset="100%" stop-color="#ece3d2"/>
+              </linearGradient>
+              <!-- 纸槽木壁纹理色 -->
+              <linearGradient id="vatWoodG" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#9e8768"/>
+                <stop offset="50%" stop-color="#856e51"/>
+                <stop offset="100%" stop-color="#6c573f"/>
+              </linearGradient>
+              <!-- 槽内乳白纸浆液 -->
+              <linearGradient id="pulpLiquidG" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#e5dcc8"/>
+                <stop offset="45%" stop-color="#d7cbb2"/>
+                <stop offset="100%" stop-color="#c3b497"/>
+              </linearGradient>
+              <!-- 帘床竹丝帘面 -->
+              <linearGradient id="bambooMatG" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#efe5cf"/>
+                <stop offset="100%" stop-color="#e1d3b5"/>
+              </linearGradient>
+              <!-- 湿纸表面微光 -->
+              <linearGradient id="wetSheetG" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0%" stop-color="#fcf8ed"/>
+                <stop offset="55%" stop-color="#f2e8d3"/>
+                <stop offset="100%" stop-color="#e5d7b9"/>
+              </linearGradient>
+              <!-- 槽内液面裁切 -->
+              <clipPath id="vatClip">
+                <rect x="108" y="294" width="664" height="122" rx="6"/>
+              </clipPath>
+            </defs>
+
+            <!-- 背景氛围 -->
+            <rect x="0" y="0" width="880" height="460" fill="url(#pmSkyG)"/>
+            <!-- 极淡窗格投影 -->
+            <g opacity=".22" fill="#e4d9c3">
+              <rect x="120" y="0" width="2" height="290"/>
+              <rect x="758" y="0" width="2" height="290"/>
+              <rect x="120" y="70" width="638" height="1.5"/>
+            </g>
+
+            <!-- 纸槽外框（木质纸槽后沿与槽壁） -->
+            <path d="M90 282 H790 L798 424 A12 12 0 0 1 786 436 H94 A12 12 0 0 1 82 424 Z" fill="url(#vatWoodG)"/>
+            <!-- 纸槽木沿高光 -->
+            <rect x="86" y="276" width="708" height="12" rx="4" fill="#b09978" stroke="#786246" stroke-width="1"/>
+            <!-- 槽内乳白竹浆液 -->
+            <g clip-path="url(#vatClip)">
+              <rect x="108" y="294" width="664" height="122" fill="url(#pulpLiquidG)"/>
+              <!-- 槽内悬浮竹纤维微粒（缓慢浮游） -->
+              <g class="pm-fibers" stroke="#998b70" stroke-width="1.2" stroke-linecap="round" fill="none" opacity=".52">
+                <path d="M150 342 q14-5 28 1"/>
+                <path d="M235 376 q16 4 30-2"/>
+                <path d="M312 332 q12-4 24 2"/>
+                <path d="M405 388 q18-5 34 0"/>
+                <path d="M490 346 q14 5 28-2"/>
+                <path d="M582 378 q16-4 30 2"/>
+                <path d="M668 336 q14 4 26-2"/>
+                <path d="M200 398 q12-3 22 1"/>
+                <path d="M542 402 q15-4 28 1"/>
+                <path d="M710 384 q12 3 22-2"/>
+                <path d="M358 358 q14 3 26-2"/>
+              </g>
+              <!-- 动态浆面波纹（两层错相轻漾） -->
+              <g id="pmWater" class="pm-water">
+                <path d="M40 306 q40 6 80 0 t80 0 t80 0 t80 0 t80 0 t80 0 t80 0 t80 0 t80 0 t80 0" fill="none" stroke="#f7f2e6" stroke-width="2.2" opacity=".82"/>
+                <path d="M20 315 q40 -5 80 0 t80 0 t80 0 t80 0 t80 0 t80 0 t80 0 t80 0 t80 0 t80 0" fill="none" stroke="#b5a689" stroke-width="1.5" opacity=".68"/>
+              </g>
+              <!-- 滴水激起的槽面涟漪 -->
+              <g id="pmRipples" class="pm-ripples" fill="none" stroke="#f8f4ea" stroke-width="1.4">
+                <ellipse class="rip1" cx="352" cy="312" rx="14" ry="4" opacity="0"/>
+                <ellipse class="rip2" cx="440" cy="314" rx="16" ry="4.5" opacity="0"/>
+                <ellipse class="rip3" cx="528" cy="312" rx="14" ry="4" opacity="0"/>
+              </g>
+            </g>
+            <!-- 槽面阴影投影（随帘架升降微变） -->
+            <ellipse id="pmShadow" cx="440" cy="318" rx="142" ry="12" fill="#6f6148" opacity=".16"/>
+
+            <!-- 可动核心：竹帘与木质帘床（含湿纤维层与成纸层，一体联动） -->
+            <g id="pmFrame">
+              <!-- 木质外框与卯榫 -->
+              <rect x="306" y="114" width="268" height="164" rx="4" fill="#8b7352" stroke="#614e36" stroke-width="1.5"/>
+              <rect x="316" y="124" width="248" height="144" rx="2" fill="url(#bambooMatG)"/>
+
+              <!-- 细密竹帘横向帘纹 + 纵向丝线 -->
+              <g stroke="#c3b393" stroke-width="0.9" opacity=".82">
+                <line x1="319" y1="138" x2="561" y2="138"/>
+                <line x1="319" y1="152" x2="561" y2="152"/>
+                <line x1="319" y1="166" x2="561" y2="166"/>
+                <line x1="319" y1="180" x2="561" y2="180"/>
+                <line x1="319" y1="194" x2="561" y2="194"/>
+                <line x1="319" y1="208" x2="561" y2="208"/>
+                <line x1="319" y1="222" x2="561" y2="222"/>
+                <line x1="319" y1="236" x2="561" y2="236"/>
+                <line x1="319" y1="250" x2="561" y2="250"/>
+                <line x1="319" y1="262" x2="561" y2="262"/>
+              </g>
+              <g stroke="#b2a07e" stroke-width="0.7" stroke-dasharray="2 4" opacity=".6">
+                <line x1="365" y1="126" x2="365" y2="266"/>
+                <line x1="440" y1="126" x2="440" y2="266"/>
+                <line x1="515" y1="126" x2="515" y2="266"/>
+              </g>
+
+              <!-- 左右木质握手榫柄 -->
+              <rect x="292" y="156" width="16" height="80" rx="3" fill="#735d41" stroke="#53422c" stroke-width="1"/>
+              <rect x="572" y="156" width="16" height="80" rx="3" fill="#735d41" stroke="#53422c" stroke-width="1"/>
+              <!-- 四角木扣 -->
+              <rect x="303" y="111" width="18" height="10" rx="2" fill="#6b563b"/>
+              <rect x="559" y="111" width="18" height="10" rx="2" fill="#6b563b"/>
+              <rect x="303" y="271" width="18" height="10" rx="2" fill="#6b563b"/>
+              <rect x="559" y="271" width="18" height="10" rx="2" fill="#6b563b"/>
+
+              <!-- 湿浆纤维沉积层（第2步起浮现） -->
+              <g id="pmWet" opacity="0">
+                <rect x="318" y="126" width="244" height="140" rx="1" fill="#e2d5ba" opacity=".9"/>
+                <g stroke="#a59472" stroke-width="1.2" stroke-linecap="round" opacity=".62" fill="none">
+                  <path d="M332 148 q28-7 56 1 t58-2 t54 2"/>
+                  <path d="M328 178 q32 6 64-2 t60 3 t56-2"/>
+                  <path d="M336 210 q26-6 54 1 t62-2 t52 2"/>
+                  <path d="M330 242 q30 5 60-2 t58 2 t54-1"/>
+                </g>
+              </g>
+
+              <!-- 成形湿纸层（第4步固定于帘面，随帘架同步倾角） -->
+              <g id="pmSheet" opacity="0">
+                <rect x="320" y="128" width="240" height="136" rx="1" fill="url(#wetSheetG)" stroke="#cec1a6" stroke-width="1.2"/>
+                <g stroke="#d5c8ad" stroke-width="0.8" opacity=".72">
+                  <line x1="328" y1="150" x2="552" y2="150"/>
+                  <line x1="328" y1="174" x2="552" y2="174"/>
+                  <line x1="328" y1="198" x2="552" y2="198"/>
+                  <line x1="328" y1="222" x2="552" y2="222"/>
+                  <line x1="328" y1="246" x2="552" y2="246"/>
+                </g>
+                <ellipse cx="432" cy="182" rx="88" ry="38" fill="#fffdf7" opacity=".52"/>
+              </g>
+            </g>
+
+            <!-- 沥水阶段水珠滴落 -->
+            <g id="pmDrips">
+              <path class="d1" d="M352 276 c0 0 4 6.5 4 9.5 a4 4 0 1 1 -8 0 c0-3 4-9.5 4-9.5z" fill="#b4a485" opacity="0"/>
+              <path class="d2" d="M440 282 c0 0 3.5 6 3.5 8.8 a3.5 3.5 0 1 1 -7 0 c0-2.8 3.5-8.8 3.5-8.8z" fill="#b4a485" opacity="0"/>
+              <path class="d3" d="M528 286 c0 0 4 6.5 4 9.5 a4 4 0 1 1 -8 0 c0-3 4-9.5 4-9.5z" fill="#b4a485" opacity="0"/>
+              <path class="d4" d="M396 280 c0 0 3 5.2 3 7.6 a3 3 0 1 1 -6 0 c0-2.4 3-7.6 3-7.6z" fill="#c3b497" opacity="0"/>
+              <path class="d5" d="M484 284 c0 0 3 5.2 3 7.6 a3 3 0 1 1 -6 0 c0-2.4 3-7.6 3-7.6z" fill="#c3b497" opacity="0"/>
+            </g>
+
+            <!-- 纸槽前壁遮罩（入水时营造帘架真实浸没在浆液中的景深感） -->
+            <path d="M90 364 H790 L796 424 A12 12 0 0 1 784 436 H96 A12 12 0 0 1 84 424 Z" fill="url(#vatWoodG)" opacity=".92"/>
+            <line x1="94" y1="364" x2="786" y2="364" stroke="#b39c7b" stroke-width="1.5" opacity=".7"/>
+            <!-- 纸槽木板装饰线 -->
+            <line x1="112" y1="398" x2="768" y2="398" stroke="#5d4a35" stroke-width="1" opacity=".45"/>
+
+            <!-- 阶段标注字样 -->
+            <text id="pmStageTag" x="440" y="64" text-anchor="middle" font-size="20" fill="#485838" opacity="0"></text>
+          </svg>
+        </div>
+
+        <div class="pm-controls">
+          <div class="pm-actions">
+            <button class="btn" id="pmAuto" type="button" aria-pressed="false">观看演示</button>
+            <button class="btn ghost" id="pmStepPrev" type="button">上一步</button>
+            <button class="btn ghost" id="pmStep" type="button">下一步</button>
+            <button class="btn ghost" id="pmReset" type="button">重置</button>
+            <span class="pm-stepnow" id="pmStepNow" aria-live="polite">—</span>
+          </div>
+          <p class="pm-caption" id="pmCaption" aria-live="polite">四个连贯动作：<b>入水 · 摇荡 · 提帘 · 沥水成纸</b>——厚薄与匀度，全在匠人手腕起落的分寸之间。</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== 04 从湿纸到成纸 ==================== -->
+<section class="sec sec-finish" id="finish">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="kicker fade"><span class="no">04</span>从湿纸到成纸</p>
+      <h2 class="sec-title fade">最后的水分，交给时间与火</h2>
+      <p class="lead fade">离开竹帘的湿纸层层相叠，还需历经压榨脱水、逐张分揭、贴焙干燥，方才成为一张平整可落笔的成纸。每一步都急不得：水分退得太急，纸面易起褶皱；火候偏燥，纤维便容易发脆。</p>
+    </div>
+
+    <!-- 湿纸 vs 成纸 实物微距对照 -->
+    <div class="compare">
+      <figure class="fade wet-fig">
+        <div class="cmp-media">
+          <img src="assets/img/finish-wet.jpg" alt="刚揭覆于木板上的湿润手工竹纸，纸面微泛水光" loading="eager">
+          <div class="wet-sag" aria-hidden="true">
+            <span class="wet-glint"></span>
+            <span class="wet-drop d-a"></span>
+            <span class="wet-drop d-b"></span>
+          </div>
+          <span class="cmp-tag">焙干之前</span>
+        </div>
+        <figcaption>
+          <span class="cmp-title">湿纸</span>
+          <small>纤维含水交织 · 质地柔软沉润 · 需压榨脱水并逐张揭分</small>
+        </figcaption>
+      </figure>
+
+      <figure class="fade dry-fig">
+        <div class="cmp-media">
+          <img src="assets/img/finish-dry.jpg" alt="焙干后的手工竹纸成纸，轻掀一角可见透光帘纹与细腻纤维" loading="eager">
+          <div class="sheen" aria-hidden="true"></div>
+          <span class="cmp-tag dry">焙干之后</span>
+        </div>
+        <figcaption>
+          <span class="cmp-title">成纸</span>
+          <small>贴焙干燥定形 · 纸面平整透光 · 竹帘丝纹与纤维细腻可辨</small>
+        </figcaption>
+      </figure>
+    </div>
+
+    <!-- 举纸迎光：透光细察互动灯箱 -->
+    <div class="lighttable fade" id="lightTable">
+      <div class="lt-head">
+        <div>
+          <p class="lt-eyebrow">微距观纸</p>
+          <h3>举纸迎光：细看竹帘纹与交织纤维</h3>
+        </div>
+        <div class="lt-presets" role="group" aria-label="光照预设">
+          <button class="lt-preset" type="button" data-light="15">室内漫射</button>
+          <button class="lt-preset active" type="button" data-light="58">窗畔侧光</button>
+          <button class="lt-preset" type="button" data-light="96">举纸迎光</button>
+        </div>
+      </div>
+
+      <div class="lt-stage" id="ltStage" style="--light: 0.58">
+        <img class="lt-backlit" src="assets/img/paper-backlight.jpg" alt="迎光透视下的手工竹纸横向帘纹与竹纤维" loading="eager">
+        <div class="lt-surface" aria-hidden="true"></div>
+        <div class="lt-glow" aria-hidden="true"></div>
+
+        <!-- 透光达标时浮现的微标注 -->
+        <div class="lt-callouts" id="ltCallouts" aria-hidden="true">
+          <div class="lt-pin pin-1">
+            <i></i>
+            <span>横向竹帘纹 · 抄纸竹丝所留</span>
+          </div>
+          <div class="lt-pin pin-2">
+            <i></i>
+            <span>纵向丝线印 · 编缀竹帘的经线</span>
+          </div>
+          <div class="lt-pin pin-3">
+            <i></i>
+            <span>交织嫩竹纤维 · 摇荡铺展成网</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="lt-controls">
+        <label class="lt-label" for="lightSlider">调节背光强弱</label>
+        <input type="range" id="lightSlider" min="0" max="100" value="58" aria-label="透光亮度滑块">
+        <span class="lt-val" id="lightVal">58%</span>
+      </div>
+      <p class="lt-desc" id="ltDesc" aria-live="polite">移近窗光，纸面由温润素白渐显通透，抄纸竹帘留下的细密横纹与散落竹纤清晰可见。</p>
+    </div>
+
+    <!-- 这张纸，去往哪里：三类真实用途图册 -->
+    <div class="uses-head fade">
+      <p class="uses-eyebrow">器用与延续</p>
+      <h3 class="sec-title uses-title">这张纸，去往哪里</h3>
+    </div>
+
+    <div class="uses">
+      <article class="use fade">
+        <div class="use-media">
+          <img src="assets/img/use-calligraphy.jpg" alt="手工竹纸配以淡墨晕染、竹杆毛笔与砚台" loading="eager">
+        </div>
+        <div class="use-body">
+          <span class="use-no">一</span>
+          <h3>书画用纸</h3>
+          <p>竹纸洁净柔韧，历来常用于书画创作。现代科学检测研究亦对传统竹纸的纤维结构与纸张特性做过分析，为其品质提供侧证。</p>
+        </div>
+      </article>
+
+      <article class="use fade">
+        <div class="use-media">
+          <img src="assets/img/use-printing.jpg" alt="手工竹纸装帧的传统线装书与木雕印版" loading="eager">
+        </div>
+        <div class="use-body">
+          <span class="use-no">二</span>
+          <h3>印刷与文化载体</h3>
+          <p>历史上竹纸曾是大众读物、雕版印本与日常文书的重要用纸。它承载文字流布，也维系着江南地方造纸业的世代运转。</p>
+        </div>
+      </article>
+
+      <article class="use fade">
+        <div class="use-media">
+          <img src="assets/img/use-restoration.jpg" alt="用于古籍修复补配的轻薄手工竹纸与修复工具" loading="eager">
+        </div>
+        <div class="use-body">
+          <span class="use-no">三</span>
+          <h3>古籍修复用纸</h3>
+          <p>手工竹纸与诸多古籍原纸性质相近，修复师依纸性选纸补配。富阳当地纸坊至今仍在为修复与印制需求供纸，技艺因“被使用”而延续。</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== 05 资料与说明 ==================== -->
+<section class="sec sec-about" id="about">
+  <div class="wrap">
+    <div class="about-grid">
+      <div class="about-intro">
+        <p class="kicker fade"><span class="no">05</span>资料与说明</p>
+        <h2 class="sec-title fade">一张纸的出处</h2>
+        <p class="lead fade">本展所述富阳竹纸的原料特性、工艺脉络、名录信息与用途案例，均整理自公开文献与既有研究记载。</p>
+      </div>
+
+      <div class="about-table-wrap fade">
+        <table class="src-table">
+          <thead>
+            <tr>
+              <th scope="col">内容</th>
+              <th scope="col">要点</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>原料</td>
+              <td>嫩竹（毛竹嫩秆），砍伐讲究“不老不嫩”，去竹青与竹黄，取中层柔韧纤维</td>
+            </tr>
+            <tr>
+              <td>工序</td>
+              <td>依《天工开物》所载竹纸工序脉络整理，取主干六步；传统细目各地记载分合不一，本展不作单一计数</td>
+            </tr>
+            <tr>
+              <td>身份</td>
+              <td>2006年列入第一批国家级非物质文化遗产名录，编号 Ⅷ-71，浙江富阳申报；当地北宋泗洲遗址留有宋代造纸作坊实物证据</td>
+            </tr>
+            <tr>
+              <td>用途</td>
+              <td>书画用纸、印刷与文化载体、古籍修复按纸性选纸补配</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- 页尾 -->
+<footer class="footer" id="foot">
+  <div class="wrap foot-grid">
+    <div class="foot-col-brand">
+      <p class="foot-brand">从一根竹到一张纸</p>
+      <p class="foot-sub">富阳竹纸 · 技艺与来处</p>
+      <p class="foot-seal-line">
+        <span class="foot-seal" aria-hidden="true">富阳竹纸</span>
+        <span>国家级非物质文化遗产 · 编号 Ⅷ-71</span>
+      </p>
+    </div>
+
+    <div class="foot-col">
+      <p class="foot-head">展陈脉络</p>
+      <ul class="foot-list">
+        <li><a href="#origin">01 · 竹从哪里来</a></li>
+        <li><a href="#pulp">02 · 竹怎样成为浆</a></li>
+        <li><a href="#sheet">03 · 亲手看懂抄纸</a></li>
+        <li><a href="#finish">04 · 从湿纸到成纸</a></li>
+        <li><a href="#about">05 · 资料与说明</a></li>
+      </ul>
+    </div>
+
+    <div class="foot-col">
+      <p class="foot-head">文献与整理</p>
+      <p class="foot-desc">依公开研究文献、地方志资料与传统工艺记载整理呈现。</p>
+      <a class="back-top" href="#top">回到页首 ↑</a>
+    </div>
+  </div>
+
+  <div class="wrap foot-bottom">
+    <p>© 2026 第八组（胡子茜 · 黄宝怡 · 裘爽）</p>
+    <p class="foot-place">浙江富阳 · 竹纸制作技艺</p>
+  </div>
+</footer>
+
+<script src="js/interactions.js" defer></script>
+<script src="js/papermaking.js" defer></script>
+</body>
+</html>
